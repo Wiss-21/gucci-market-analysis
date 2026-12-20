@@ -1,0 +1,782 @@
+{
+  "items_by_market": {
+    "United.States": 5764,
+    "Germany": 5418,
+    "Canada": 5185,
+    "Sweden": 4916,
+    "Hong.Kong": 4398,
+    "South.Korea": 3796,
+    "Australia": 2972
+  },
+  "any_duplicate_codes": false,
+  "any_discounts": false,
+  "max_fx_diff": 0.003886351324476678,
+  "matched": {
+    "Australia": 2379,
+    "Canada": 4177,
+    "Hong.Kong": 3403,
+    "South.Korea": 2988,
+    "Sweden": 4831,
+    "United.States": 3353
+  },
+  "gap": [
+    {
+      "market": "Hong.Kong",
+      "matched_items": 3403,
+      "median_gap_displayed": 0.2089402606593147,
+      "median_gap_pretax": 0.43863891018458445,
+      "p10_pretax": 0.2924778417520746,
+      "p90_pretax": 0.5754134407198035,
+      "share_more_than_10pct_above": 0.9929473993535116,
+      "ci_lo_pretax": 0.43427525121086324,
+      "ci_hi_pretax": 0.4409781604450471,
+      "ci_lo_displayed": 0.20566399979031935,
+      "ci_hi_displayed": 0.210906017180712
+    },
+    {
+      "market": "United.States",
+      "matched_items": 3353,
+      "median_gap_displayed": 0.1782490774087413,
+      "median_gap_pretax": 0.4021164021164023,
+      "p10_pretax": 0.24521072796934873,
+      "p90_pretax": 0.6031746031746033,
+      "share_more_than_10pct_above": 0.9657023560990158,
+      "ci_lo_pretax": 0.3966480446927374,
+      "ci_hi_pretax": 0.40740740740740744,
+      "ci_lo_displayed": 0.17380285447512334,
+      "ci_hi_displayed": 0.18269530034235926
+    },
+    {
+      "market": "Canada",
+      "matched_items": 4177,
+      "median_gap_displayed": 0.10756827924448253,
+      "median_gap_pretax": 0.31800625230093416,
+      "p10_pretax": 0.16810496789210197,
+      "p90_pretax": 0.5068611292115452,
+      "share_more_than_10pct_above": 0.9557098395977974,
+      "ci_lo_pretax": 0.3109461058809073,
+      "ci_hi_pretax": 0.3201481909558108,
+      "ci_lo_displayed": 0.10199701023419849,
+      "ci_hi_displayed": 0.10936822769395893
+    },
+    {
+      "market": "South.Korea",
+      "matched_items": 2988,
+      "median_gap_displayed": 0.19108141477231477,
+      "median_gap_pretax": 0.28853353052641295,
+      "p10_pretax": 0.16172021772321443,
+      "p90_pretax": 0.3859592364930442,
+      "share_more_than_10pct_above": 0.9424364123159303,
+      "ci_lo_pretax": 0.28329558934541144,
+      "ci_hi_pretax": 0.29190775517344386,
+      "ci_lo_displayed": 0.18623962040332165,
+      "ci_hi_displayed": 0.1947127605490595
+    },
+    {
+      "market": "Australia",
+      "matched_items": 2379,
+      "median_gap_displayed": 0.10968140922057978,
+      "median_gap_pretax": 0.20047352452044498,
+      "p10_pretax": 0.1288808942767885,
+      "p90_pretax": 0.2948927904939631,
+      "share_more_than_10pct_above": 0.9058427910886927,
+      "ci_lo_pretax": 0.19986436796577745,
+      "ci_hi_pretax": 0.20199830769765725,
+      "ci_lo_displayed": 0.10894797801818656,
+      "ci_hi_displayed": 0.11146259928353408
+    },
+    {
+      "market": "Sweden",
+      "matched_items": 4831,
+      "median_gap_displayed": 0.0,
+      "median_gap_pretax": -0.04800000000000004,
+      "p10_pretax": -0.048000000000000154,
+      "p90_pretax": -0.04799999999999993,
+      "share_more_than_10pct_above": 0.0,
+      "ci_lo_pretax": -0.04800000000000004,
+      "ci_hi_pretax": -0.04800000000000004,
+      "ci_lo_displayed": 0.0,
+      "ci_hi_displayed": 0.0
+    }
+  ],
+  "basket_n": 1072,
+  "basket": {
+    "Hong.Kong": 0.439538621823224,
+    "United.States": 0.3966480446927374,
+    "Canada": 0.3098214503500255,
+    "South.Korea": 0.26276285991588444,
+    "Australia": 0.20021989523455774
+  },
+  "basket_max_shift": 0.025770670610528512,
+  "basket_same_order": true,
+  "sweden_same_price_share": 1.0,
+  "sweden_n": 4831,
+  "group_medians": {
+    "Ready-to-wear": {
+      "Hong.Kong": 0.4971201666961529,
+      "United.States": 0.5555555555555556,
+      "Canada": 0.47102226992218954,
+      "South.Korea": 0.3346274129192277,
+      "Australia": 0.21044326067913977,
+      "Sweden": -0.04800000000000004
+    },
+    "Kids": {
+      "Hong.Kong": 0.439538621823224,
+      "United.States": 0.47058823529411775,
+      "Canada": 0.3842707848644682,
+      "South.Korea": null,
+      "Australia": 0.2011834438134792,
+      "Sweden": -0.04800000000000004
+    },
+    "Accessories and small leather goods": {
+      "Hong.Kong": 0.47259576880420484,
+      "United.States": 0.4222222222222223,
+      "Canada": 0.33187670898363897,
+      "South.Korea": 0.3419605305726301,
+      "Australia": 0.2672434839492215,
+      "Sweden": -0.04800000000000004
+    },
+    "Shoes": {
+      "Hong.Kong": 0.4683293942596882,
+      "United.States": 0.3732833957553059,
+      "Canada": 0.28248814953939716,
+      "South.Korea": 0.2740632469760198,
+      "Australia": 0.16468010765099472,
+      "Sweden": -0.04800000000000004
+    },
+    "Jewellery": {
+      "Hong.Kong": 0.339752421901387,
+      "United.States": 0.33333333333333326,
+      "Canada": 0.2543600751274482,
+      "South.Korea": 0.3056137735079403,
+      "Australia": null,
+      "Sweden": -0.04800000000000004
+    },
+    "Bags": {
+      "Hong.Kong": 0.3634487232411392,
+      "United.States": 0.4133333333333331,
+      "Canada": 0.3170780788838208,
+      "South.Korea": 0.2194776465239099,
+      "Australia": 0.1654035114445669,
+      "Sweden": -0.04800000000000004
+    },
+    "Other": {
+      "Hong.Kong": 0.34382461771263717,
+      "United.States": 0.3049962714392245,
+      "Canada": 0.31952163747173135,
+      "South.Korea": 0.2721364972641469,
+      "Australia": 0.1804451953745474,
+      "Sweden": -0.04800000000000004
+    },
+    "Home decor": {
+      "Hong.Kong": 0.40355015627764357,
+      "United.States": 0.30268199233716464,
+      "Canada": 0.23935576800869907,
+      "South.Korea": 0.16391925545281505,
+      "Australia": 0.29489279049396333,
+      "Sweden": -0.04800000000000004
+    },
+    "Watches": {
+      "Hong.Kong": 0.2865876432545065,
+      "United.States": 0.30305039787798416,
+      "Canada": 0.17761220127644295,
+      "South.Korea": 0.3066282364244186,
+      "Australia": null,
+      "Sweden": -0.04800000000000004
+    },
+    "Beauty and fragrance": {
+      "Hong.Kong": 0.17506524711616644,
+      "United.States": 0.09695682944090578,
+      "Canada": -0.006286174249683807,
+      "South.Korea": 0.08496808917384757,
+      "Australia": 0.020490987056166254,
+      "Sweden": null
+    }
+  },
+  "other_share": 0.02200558421276797,
+  "type_rel": {
+    "Beauty and fragrance": -0.2553147282222753,
+    "Watches": -0.09335415407374542,
+    "Jewellery": -0.05355887281455629,
+    "Home decor": -0.04867373141569864,
+    "Other": -0.045368880077298314,
+    "Bags": -0.0338054652444018,
+    "Shoes": -0.016984865093474612,
+    "Kids": 0.03408649916823081,
+    "Accessories and small leather goods": 0.03762601897662776,
+    "Ready-to-wear": 0.08420000922469732
+  },
+  "type_cells_missing": {
+    "Kids": [
+      "South Korea"
+    ],
+    "Jewellery": [
+      "Australia"
+    ],
+    "Watches": [
+      "Australia"
+    ]
+  },
+  "price_band_edges": [
+    33,
+    380,
+    780,
+    1500,
+    58000
+  ],
+  "price_band_gaps": {
+    "cheapest quarter": {
+      "Hong.Kong": 0.40355015627764346,
+      "United.States": 0.3793103448275861,
+      "Canada": 0.309095787496646,
+      "South.Korea": 0.2734240848119849,
+      "Australia": 0.20710344876555897
+    },
+    "second": {
+      "Hong.Kong": 0.46083791775836347,
+      "United.States": 0.39393939393939403,
+      "Canada": 0.301314730346123,
+      "South.Korea": 0.3017950452437672,
+      "Australia": 0.21982654176967542
+    },
+    "third": {
+      "Hong.Kong": 0.45367694757327337,
+      "United.States": 0.4172335600907029,
+      "Canada": 0.3250603702709953,
+      "South.Korea": 0.29620976647869723,
+      "Australia": 0.2004831166599471
+    },
+    "dearest quarter": {
+      "Hong.Kong": 0.39646151912472605,
+      "United.States": 0.43790849673202614,
+      "Canada": 0.349732907285899,
+      "South.Korea": 0.256448401283792,
+      "Australia": 0.1804451953745474
+    }
+  },
+  "sensitivity": {
+    "main": {
+      "Hong.Kong": 0.43863891018458445,
+      "United.States": 0.4021164021164023,
+      "Canada": 0.31800625230093416,
+      "South.Korea": 0.28853353052641295,
+      "Australia": 0.20047352452044498,
+      "Sweden": -0.04800000000000004
+    },
+    "(a) file's own EUR prices": {
+      "Hong.Kong": 0.44195275,
+      "United.States": 0.3995023333333334,
+      "Canada": 0.32314162790697676,
+      "South.Korea": 0.2873746753246753,
+      "Australia": 0.19824886363636351,
+      "Sweden": -0.04800000000000004
+    },
+    "(b) US at November rate": {
+      "Hong.Kong": 0.43863891018458445,
+      "United.States": 0.3812239391709591,
+      "Canada": 0.31800625230093416,
+      "South.Korea": 0.28853353052641295,
+      "Australia": 0.20047352452044498,
+      "Sweden": -0.04800000000000004
+    },
+    "(c) no tax adjustment": {
+      "Hong.Kong": 0.2089402606593147,
+      "United.States": 0.1782490774087413,
+      "Canada": 0.10756827924448253,
+      "South.Korea": 0.19108141477231477,
+      "Australia": 0.10968140922057978,
+      "Sweden": 0.0
+    },
+    "(d) trimmed 1%": {
+      "Hong.Kong": 0.43863891018458445,
+      "United.States": 0.402116402116402,
+      "Canada": 0.31771159407327887,
+      "South.Korea": 0.2882834929568292,
+      "Australia": 0.20047352452044498,
+      "Sweden": -0.04800000000000004
+    }
+  },
+  "max_shift_ab_d": 0.020892462945443224,
+  "range_table": [
+    {
+      "market": "United.States",
+      "items": 5764,
+      "sold_only_in_this_market": 1505,
+      "not_sold_in_Germany": 2411,
+      "only_here_share": 0.261
+    },
+    {
+      "market": "Hong.Kong",
+      "items": 4398,
+      "sold_only_in_this_market": 213,
+      "not_sold_in_Germany": 995,
+      "only_here_share": 0.048
+    },
+    {
+      "market": "South.Korea",
+      "items": 3796,
+      "sold_only_in_this_market": 177,
+      "not_sold_in_Germany": 808,
+      "only_here_share": 0.047
+    },
+    {
+      "market": "Australia",
+      "items": 2972,
+      "sold_only_in_this_market": 103,
+      "not_sold_in_Germany": 593,
+      "only_here_share": 0.035
+    },
+    {
+      "market": "Canada",
+      "items": 5185,
+      "sold_only_in_this_market": 152,
+      "not_sold_in_Germany": 1008,
+      "only_here_share": 0.029
+    },
+    {
+      "market": "Germany",
+      "items": 5418,
+      "sold_only_in_this_market": 77,
+      "not_sold_in_Germany": 0,
+      "only_here_share": 0.014
+    },
+    {
+      "market": "Sweden",
+      "items": 4916,
+      "sold_only_in_this_market": 9,
+      "not_sold_in_Germany": 85,
+      "only_here_share": 0.002
+    }
+  ],
+  "us_only_vs_range_max_diff_points": 6.737891967787228,
+  "us_only_over": [
+    "Shoes",
+    6.737891967787228
+  ],
+  "us_only_under": [
+    "Ready-to-wear",
+    -6.236797996961318
+  ],
+  "type_mix": {
+    "Accessories and small leather goods": {
+      "Germany": 18.899963086009596,
+      "Sweden": 20.423108218063465,
+      "United.States": 21.165857043719637,
+      "Canada": 21.06075216972035,
+      "Australia": 23.82234185733513,
+      "Hong.Kong": 20.05457025920873,
+      "South.Korea": 23.024236037934667
+    },
+    "Bags": {
+      "Germany": 15.153193060169803,
+      "Sweden": 15.744507729861676,
+      "United.States": 16.568355308813324,
+      "Canada": 14.811957569913211,
+      "Australia": 16.95827725437416,
+      "Hong.Kong": 17.030468394724874,
+      "South.Korea": 22.55005268703899
+    },
+    "Beauty and fragrance": {
+      "Germany": 4.909560723514212,
+      "Sweden": 0.0,
+      "United.States": 5.117973629424011,
+      "Canada": 5.207328833172613,
+      "Australia": 8.209959623149395,
+      "Hong.Kong": 5.002273760800364,
+      "South.Korea": 3.556375131717598
+    },
+    "Home decor": {
+      "Germany": 3.4514581026208933,
+      "Sweden": 3.4377542717656633,
+      "United.States": 3.296321998612075,
+      "Canada": 3.220829315332691,
+      "Australia": 4.912516823687752,
+      "Hong.Kong": 3.910868576625739,
+      "South.Korea": 4.610115911485774
+    },
+    "Jewellery": {
+      "Germany": 8.047249907715024,
+      "Sweden": 8.462164361269323,
+      "United.States": 7.8244274809160315,
+      "Canada": 8.736740597878494,
+      "Australia": 0.37012113055181695,
+      "Hong.Kong": 8.685766257389723,
+      "South.Korea": 10.24762908324552
+    },
+    "Kids": {
+      "Germany": 12.12624584717608,
+      "Sweden": 12.184703010577705,
+      "United.States": 10.964607911172797,
+      "Canada": 10.337512054001929,
+      "Australia": 13.156123822341858,
+      "Hong.Kong": 12.005457025920874,
+      "South.Korea": 0.0
+    },
+    "Other": {
+      "Germany": 2.177925433739387,
+      "Sweden": 2.196908055329536,
+      "United.States": 2.5676613462873004,
+      "Canada": 1.9286403085824495,
+      "Australia": 2.759084791386272,
+      "Hong.Kong": 2.2282855843565255,
+      "South.Korea": 2.528977871443625
+    },
+    "Ready-to-wear": {
+      "Germany": 23.385012919896642,
+      "Sweden": 24.87794955248169,
+      "United.States": 18.927827897293543,
+      "Canada": 23.548698167791706,
+      "Australia": 21.366083445491252,
+      "Hong.Kong": 20.895861755343336,
+      "South.Korea": 20.732349841938884
+    },
+    "Shoes": {
+      "Germany": 9.76375046142488,
+      "Sweden": 10.557363710333604,
+      "United.States": 11.86675919500347,
+      "Canada": 9.161041465766633,
+      "Australia": 8.44549125168237,
+      "Hong.Kong": 8.231014097316962,
+      "South.Korea": 10.1159114857745
+    },
+    "Watches": {
+      "Germany": 2.085640457733481,
+      "Sweden": 2.115541090317331,
+      "United.States": 1.7002081887578073,
+      "Canada": 1.986499517839923,
+      "Australia": 0.0,
+      "Hong.Kong": 1.9554342883128695,
+      "South.Korea": 2.634351949420443
+    }
+  },
+  "coverage_of_germany_by_type": {
+    "Accessories and small leather goods": {
+      "Sweden": 0.9580078125,
+      "United.States": 0.64453125,
+      "Canada": 0.8232421875,
+      "Australia": 0.513671875,
+      "Hong.Kong": 0.603515625,
+      "South.Korea": 0.6142578125
+    },
+    "Bags": {
+      "Sweden": 0.9196102314250914,
+      "United.States": 0.610231425091352,
+      "Canada": 0.7259439707673568,
+      "Australia": 0.5164433617539586,
+      "Hong.Kong": 0.6638246041412911,
+      "South.Korea": 0.7551766138855055
+    },
+    "Beauty and fragrance": {
+      "Sweden": null,
+      "United.States": 0.7481203007518797,
+      "Canada": 0.8233082706766918,
+      "Australia": 0.8646616541353384,
+      "Hong.Kong": 0.7443609022556391,
+      "South.Korea": 0.4849624060150376
+    },
+    "Home decor": {
+      "Sweden": 0.893048128342246,
+      "United.States": 0.6844919786096256,
+      "Canada": 0.8716577540106952,
+      "Australia": 0.7593582887700535,
+      "Hong.Kong": 0.7540106951871658,
+      "South.Korea": 0.8823529411764706
+    },
+    "Jewellery": {
+      "Sweden": 0.9403669724770642,
+      "United.States": 0.6995412844036697,
+      "Canada": 0.9243119266055045,
+      "Australia": 0.02522935779816514,
+      "Hong.Kong": 0.8004587155963303,
+      "South.Korea": 0.805045871559633
+    },
+    "Kids": {
+      "Sweden": 0.908675799086758,
+      "United.States": 0.5646879756468798,
+      "Canada": 0.6834094368340944,
+      "Australia": 0.4794520547945205,
+      "Hong.Kong": 0.639269406392694,
+      "South.Korea": null
+    },
+    "Other": {
+      "Sweden": 0.8135593220338984,
+      "United.States": 0.652542372881356,
+      "Canada": 0.7203389830508474,
+      "Australia": 0.4491525423728814,
+      "Hong.Kong": 0.635593220338983,
+      "South.Korea": 0.6694915254237288
+    },
+    "Ready-to-wear": {
+      "Sweden": 0.9518547750591949,
+      "United.States": 0.5335438042620363,
+      "Canada": 0.7095501183898973,
+      "Australia": 0.35990528808208366,
+      "Hong.Kong": 0.5398579321231255,
+      "South.Korea": 0.46408839779005523
+    },
+    "Shoes": {
+      "Sweden": 0.9792060491493384,
+      "United.States": 0.6578449905482041,
+      "Canada": 0.8071833648393195,
+      "Australia": 0.41965973534971646,
+      "Hong.Kong": 0.55765595463138,
+      "South.Korea": 0.6465028355387523
+    },
+    "Watches": {
+      "Sweden": 0.8938053097345132,
+      "United.States": 0.7787610619469026,
+      "Canada": 0.8230088495575221,
+      "Australia": null,
+      "Hong.Kong": 0.6902654867256637,
+      "South.Korea": 0.7522123893805309
+    }
+  },
+  "tiers": {
+    "Germany": {
+      "under 300": 22.7,
+      "300 to 800": 36.2,
+      "800 to 2,000": 26.4,
+      "over 2,000": 14.7,
+      "median pre-tax EUR price": 655.5
+    },
+    "Sweden": {
+      "under 300": 20.0,
+      "300 to 800": 40.6,
+      "800 to 2,000": 25.2,
+      "over 2,000": 14.3,
+      "median pre-tax EUR price": 656.0
+    },
+    "United.States": {
+      "under 300": 12.2,
+      "300 to 800": 34.7,
+      "800 to 2,000": 30.2,
+      "over 2,000": 22.9,
+      "median pre-tax EUR price": 859.0
+    },
+    "Canada": {
+      "under 300": 13.6,
+      "300 to 800": 35.1,
+      "800 to 2,000": 31.3,
+      "over 2,000": 20.0,
+      "median pre-tax EUR price": 808.3
+    },
+    "Australia": {
+      "under 300": 22.9,
+      "300 to 800": 35.4,
+      "800 to 2,000": 28.6,
+      "over 2,000": 13.1,
+      "median pre-tax EUR price": 625.7
+    },
+    "Hong.Kong": {
+      "under 300": 12.3,
+      "300 to 800": 33.1,
+      "800 to 2,000": 34.3,
+      "over 2,000": 20.4,
+      "median pre-tax EUR price": 922.9
+    },
+    "South.Korea": {
+      "under 300": 10.6,
+      "300 to 800": 32.3,
+      "800 to 2,000": 33.9,
+      "over 2,000": 23.2,
+      "median pre-tax EUR price": 925.3
+    }
+  },
+  "share_items_in_named_line": 0.29671176307436287,
+  "line_share": {
+    "Ace sneakers": {
+      "Germany": 0.6090808416389812,
+      "Sweden": 0.549227013832384,
+      "United.States": 0.4337265787647467,
+      "Canada": 0.5978784956605593,
+      "Australia": 0.8075370121130552,
+      "Hong.Kong": 0.6139154160982265,
+      "South.Korea": 0.4478398314014752
+    },
+    "Bamboo": {
+      "Germany": 0.8305647840531563,
+      "Sweden": 0.9153783563873067,
+      "United.States": 1.0756419153365717,
+      "Canada": 0.9643201542912248,
+      "Australia": 0.7402422611036339,
+      "Hong.Kong": 0.9777171441564347,
+      "South.Korea": 1.1854583772391991
+    },
+    "Blondie": {
+      "Germany": 1.6795865633074936,
+      "Sweden": 1.8714401952807163,
+      "United.States": 2.0471894517696043,
+      "Canada": 1.9286403085824495,
+      "Australia": 2.456258411843876,
+      "Hong.Kong": 1.9781718963165076,
+      "South.Korea": 2.3972602739726026
+    },
+    "Diana": {
+      "Germany": 0.7198228128460686,
+      "Sweden": 0.772986167615948,
+      "United.States": 1.2491325468424705,
+      "Canada": 0.9257473481195757,
+      "Australia": 0.8411843876177658,
+      "Hong.Kong": 1.2733060482037288,
+      "South.Korea": 1.5806111696522658
+    },
+    "Dionysus": {
+      "Germany": 0.7751937984496124,
+      "Sweden": 0.8136696501220505,
+      "United.States": 0.8327550312283136,
+      "Canada": 0.9064609450337512,
+      "Australia": 0.5047106325706594,
+      "Hong.Kong": 1.068667576170987,
+      "South.Korea": 1.0273972602739725
+    },
+    "Flora": {
+      "Germany": 1.0889627168696936,
+      "Sweden": 0.9764035801464606,
+      "United.States": 1.179736294240111,
+      "Canada": 1.1186113789778205,
+      "Australia": 0.7065948855989233,
+      "Hong.Kong": 1.1141427921782627,
+      "South.Korea": 1.238145416227608
+    },
+    "GG Marmont": {
+      "Germany": 3.506829088224437,
+      "Sweden": 3.925956061838894,
+      "United.States": 4.354614850798057,
+      "Canada": 4.37801350048216,
+      "Australia": 2.0524899057873487,
+      "Hong.Kong": 4.411095952705776,
+      "South.Korea": 4.794520547945205
+    },
+    "Horsebit": {
+      "Germany": 5.906238464377999,
+      "Sweden": 5.736371033360456,
+      "United.States": 5.083275503122831,
+      "Canada": 6.441658630665382,
+      "Australia": 6.056527590847914,
+      "Hong.Kong": 5.911778080945885,
+      "South.Korea": 6.322444678609063
+    },
+    "Interlocking G": {
+      "Germany": 7.327427094868956,
+      "Sweden": 7.872253864930838,
+      "United.States": 9.958362248438585,
+      "Canada": 8.081002892960463,
+      "Australia": 7.065948855989233,
+      "Hong.Kong": 8.094588449295134,
+      "South.Korea": 8.640674394099051
+    },
+    "Jackie 1961": {
+      "Germany": 0.8490217792543374,
+      "Sweden": 0.9357200976403581,
+      "United.States": 0.919500346981263,
+      "Canada": 0.9257473481195757,
+      "Australia": 0.37012113055181695,
+      "Hong.Kong": 1.068667576170987,
+      "South.Korea": 0.7112750263435195
+    },
+    "No English title": {
+      "Germany": 10.631229235880399,
+      "Sweden": 9.865744507729863,
+      "United.States": 0.0,
+      "Canada": 0.0,
+      "Australia": 0.0,
+      "Hong.Kong": 0.0,
+      "South.Korea": 7.797681770284511
+    },
+    "No named line": {
+      "Germany": 62.55075673680325,
+      "Sweden": 61.96094385679414,
+      "United.States": 69.10131852879945,
+      "Canada": 69.73963355834137,
+      "Australia": 73.41857335127861,
+      "Hong.Kong": 68.59936334697589,
+      "South.Korea": 58.772391991570075
+    },
+    "Ophidia": {
+      "Germany": 2.7316352897748244,
+      "Sweden": 2.9698942229454843,
+      "United.States": 2.9666897987508674,
+      "Canada": 3.162970106075217,
+      "Australia": 4.004037685060565,
+      "Hong.Kong": 3.865393360618463,
+      "South.Korea": 4.399367755532139
+    },
+    "Rhyton": {
+      "Germany": 0.2583979328165375,
+      "Sweden": 0.30512611879576895,
+      "United.States": 0.3469812630117973,
+      "Canada": 0.3471552555448409,
+      "Australia": 0.3028263795423957,
+      "Hong.Kong": 0.36380172805820826,
+      "South.Korea": 0.31612223393045313
+    },
+    "Screener": {
+      "Germany": 0.5352528608342562,
+      "Sweden": 0.5288852725793327,
+      "United.States": 0.4510756419153366,
+      "Canada": 0.4821600771456124,
+      "Australia": 0.6729475100942126,
+      "Hong.Kong": 0.6593906321055024,
+      "South.Korea": 0.36880927291886195
+    }
+  },
+  "line_adj": {
+    "Ace sneakers": 0.019239368984472316,
+    "Bamboo": -0.031985986863074745,
+    "Blondie": -0.020129435376569617,
+    "Diana": -0.019343665981521818,
+    "Dionysus": -0.026261379049393768,
+    "Flora": -0.04960033020182142,
+    "GG Marmont": -0.00241201161942306,
+    "Horsebit": -0.010512523493099168,
+    "Interlocking G": 0.00011623942295797551,
+    "Jackie 1961": -0.03325424666684368,
+    "No English title": 0.010266364714763165,
+    "No named line": 0.003161881996774696,
+    "Ophidia": 0.0035871914597327857
+  },
+  "line_rel": {
+    "Flora": -0.11027600554671044,
+    "Diana": -0.09146670145449598,
+    "Bamboo": -0.08403550490598535,
+    "Dionysus": -0.056223745148170995,
+    "Blondie": -0.044341841226298716,
+    "Jackie 1961": -0.02810986776693497,
+    "Horsebit": -0.024464291064470567,
+    "Interlocking G": -0.018797637350621076,
+    "Ace sneakers": -0.01627873377706468,
+    "Ophidia": -0.006391143971913138,
+    "GG Marmont": -0.003409074129027312,
+    "No named line": 0.01927990643134041,
+    "No English title": 0.03142764708600998
+  },
+  "line_n_cells": {
+    "Flora": 4,
+    "Diana": 2,
+    "Bamboo": 4,
+    "Dionysus": 4,
+    "Blondie": 5,
+    "Jackie 1961": 2,
+    "Horsebit": 5,
+    "Interlocking G": 5,
+    "Ace sneakers": 1,
+    "Ophidia": 5,
+    "GG Marmont": 5,
+    "No named line": 5,
+    "No English title": 1
+  },
+  "band_verdict": "mixed: the premium rises with price in United States and Canada; it is flat or falls elsewhere",
+  "no_tax_shift": {
+    "Hong Kong": -0.22969864952526975,
+    "United States": -0.22386732470766102,
+    "Canada": -0.21043797305645162,
+    "South Korea": -0.09745211575409818,
+    "Australia": -0.0907921152998652
+  },
+  "rank_pretax": "Hong Kong > United States > Canada > South Korea > Australia",
+  "overlap_pretax": [],
+  "overlap_displayed": [
+    "Australia and Canada"
+  ],
+  "as_text": "United States sells 26% of its range (1,505 items) in no other market in the data; no other market is above 5%. These US-only items are not concentrated in one type (shoes are +6.7 points over-represented and ready-to-wear -6.2 points under-represented against the US range), and the US file is from an earlier date, so part of this may be timing. Hong Kong carries 54% of Germany's ready-to-wear but 80% of Germany's jewellery. Leaving kids' items out (South Korea has none), bags are 23% of the South Korea range against 17% of Germany's and 17% of Canada's. The median item costs 626 EUR before tax in Australia and 925 EUR in South Korea; this mixes the price level of each market with the composition of its range, and the two are not separated here. Among named lines with at least four markets, the gap relative to each market's own median runs from -11.0 points (Flora) to -0.3 points (GG Marmont), and items with no named line sit at +1.9. Most of that is product type (for example Flora items are mostly accessories, jewellery and beauty): within the same market and product type the lines run from -5.0 points (Flora) to +0.4 points (Ophidia). 70% of items have no named line, so this is a weak signal. Caution: some ranges are nearly empty for a whole product type (beauty and fragrance in Sweden; jewellery in Australia; kids in South Korea; watches in Australia). I checked that these are real zeros in the files and not a labelling artefact, but they may reflect what was scraped rather than a Gucci decision, so differences in what a market 'carries' should be read as differences in the files first."
+}

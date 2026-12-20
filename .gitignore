@@ -1,0 +1,7 @@
+data/raw/
+data/processed/
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+_archive_scripts/
